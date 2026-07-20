@@ -1,0 +1,6 @@
+Coloque seu arquivo MP3 nesta pasta e renomeie exatamente para:
+
+musica.mp3
+
+Qualidade recomendada: 128 ou 192 kbps.
+Depois envie o arquivo musica.mp3 para o mesmo repositório do GitHub Pages.

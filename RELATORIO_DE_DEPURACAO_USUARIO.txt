@@ -1,0 +1,29 @@
+RELATÓRIO DE DEPURAÇÃO COMO USUÁRIO
+==================================
+
+Correções realizadas:
+- Removido o painel de texto que ficava sobre a arte no computador.
+- A arte e o botão agora ocupam áreas separadas; os nomes Eloá e Heitor ficam totalmente visíveis.
+- Corrigido o link usado pelos botões Compartilhar convite e Abrir convite.
+- O painel agora usa automaticamente a pasta em que estiver publicado, evitando compartilhar um endereço antigo.
+- Mantidos música, confirmação com vários nomes, pesquisa, exclusão, CSV e atualização automática.
+
+Simulações realizadas no navegador:
+- phone_small: sem corte/sobreposição, sem rolagem horizontal, configuração carregada e nenhum erro JavaScript.
+- phone: sem corte/sobreposição, sem rolagem horizontal, configuração carregada e nenhum erro JavaScript.
+- tablet: sem corte/sobreposição, sem rolagem horizontal, configuração carregada e nenhum erro JavaScript.
+- desktop: sem corte/sobreposição, sem rolagem horizontal, configuração carregada e nenhum erro JavaScript.
+- desktop_hd: sem corte/sobreposição, sem rolagem horizontal, configuração carregada e nenhum erro JavaScript.
+- Clique em Confirmar presença: abriu o formulário e iniciou a música.
+- Quantidade 2: criou dois campos de nome.
+- Segundo nome vazio: mostrou a validação correta.
+- Envio com Ana e Bia: mostrou confirmação de sucesso e enviou quantidade 2 com os dois nomes.
+- Enviar outra confirmação: limpou o formulário e voltou para 1 criança.
+- Painel: carregou totais, pesquisou nome, selecionou, excluiu, compartilhou, abriu o convite e exportou CSV.
+- CSV: não contém a coluna de protocolo.
+
+Endereço confirmado nos botões do painel:
+https://luizemsaopaulo.github.io/01Festa_Eloa_Heitor_IMAGEM_AJUSTADA_MUSICA/
+
+Observação importante:
+Os testes de gravação e exclusão usaram respostas simuladas da API para não criar nem apagar registros reais no seu Supabase. O corpo enviado foi validado com os mesmos nomes e parâmetros usados pelo banco.

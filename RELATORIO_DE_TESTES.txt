@@ -1,0 +1,1 @@
+Versão substituída pela depuração completa. Consulte RELATORIO_DE_DEPURACAO_USUARIO.txt.
